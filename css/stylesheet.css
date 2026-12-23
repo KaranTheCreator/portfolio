@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');
+
+@font-face {
+    font-family: 'Cloister Black';
+    src: url('./fonts/CloisterBlack.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@media (max-width: 768px) {
+
+    .main-container {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+
+    .timeline-item {
+        grid-template-columns: minmax(0, 1fr) 75px minmax(0, 1fr);
+        gap: 5px;
+    }
+
+    .timeline-middle {
+        width: 75px;
+        gap: 3px;
+    }
+
+    .timeline-month,
+    .timeline-year {
+        font-size: 11px;
+    }
+
+    .timeline-dot {
+        width: 9px;
+        height: 9px;
+    }
+
+    .timeline::before {
+        left: 50%;
+}
+
+    .timeline-middle {
+        position: relative;
+        width: 75px;
+        justify-self: center;
+}
+
+    .timeline-dot {
+        left: 50%;
+        transform: translateX(-50%);
+}
+
+}
+
+
+.site-title {
+    font-family: 'Cloister Black', serif;
+}
+
+body {
+    background-color: #1B2631;
+}
+
+h1, h2, h3 {
+    color: #F0F4F8;
+    text-align: center;
+}
+
+p {
+    color: #F0F4F8;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.portfolio-container,
+.threat-container,
+.about-me,
+.coming-soon {
+    background-color: #263746;
+    padding: 30px;
+    border: 1px solid #344955;
+    border-radius: 12px;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+
+    /* Animation settings */
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* Hover animation */
+.portfolio-container:hover,
+.threat-container:hover,
+.about-me:hover,
+.coming-soon:hover {
+    background-color: #344955;
+    border-color: #A5C8D6;
+    transform: translateY(-5px);
+}
+
+/* Keyboard accessibility */
+.portfolio-container:focus-visible,
+.threat-container:focus-visible,
+.about-me:focus-visible,
+.coming-soon:focus-visible {
+    outline: 2px solid #A5C8D6;
+    outline-offset: 4px;
+}
+
+.description {
+    max-width: 700px;
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 1fr 100px 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.timeline-left,
+.timeline-right {
+    padding: 20px;
+    text-align: center;
+}
+
+.timeline-left img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.timeline-right img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.timeline-right {
+    text-align: center;
+    padding: 20px;
+}
+
+
+.timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 50px;
+    bottom: 0;
+    left: 50%;
+    width: 5px;
+    background-color: #F0F4F8;
+    transform: translateX(-50%);
+}
+
+.timeline::after {
+    content: "";
+    position: absolute;
+    top: 50px;
+    left: 4%;
+    width: 92%;
+    height: 5px;
+    background-color: #F0F4F8;
+}
+
+.timeline-middle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.timeline-month,
+.timeline-year {
+    color: #F0F4F8;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 12px;
+    background-color: #F0F4F8;
+    border-radius: 50%;
+}
+
+.download-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #A5C8D6;
+    color: #1B2631;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.download-link:hover {
+    opacity: 0.8;
+}
+
+.imgofme {
+    display: block;
+    margin: 0 auto;
+    background-color: #263746;
+    padding: 1px;
+    border: 1px solid #526678;
+    border-radius: 12px;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.titleofsection {
+    text-align: center;
+    font-size: 22px;
+}
+
+.descriptionofsection {
+    text-align: center;
+    font-size: 18px;
+    max-width: 850px;
+    width: 90%;
+    margin: 0 auto;
+    padding-bottom: 12px;
+}
